@@ -1,0 +1,82 @@
+[
+  {
+    "id": "gutenberg",
+    "name": "Project Gutenberg",
+    "domain": "gutenberg.org",
+    "category": "Public Domain",
+    "media": "ebook",
+    "license": "Public Domain",
+    "urlTemplate": "https://www.gutenberg.org/ebooks/search/?query={q}",
+    "active": true
+  },
+  {
+    "id": "standardebooks",
+    "name": "Standard Ebooks",
+    "domain": "standardebooks.org",
+    "category": "Fiction & Classics",
+    "media": "ebook",
+    "license": "Public Domain",
+    "urlTemplate": "https://standardebooks.org/ebooks?query={q}",
+    "active": true
+  },
+  {
+    "id": "openlibrary",
+    "name": "Open Library",
+    "domain": "openlibrary.org",
+    "category": "Public Domain",
+    "media": "both",
+    "license": "Open / Lending",
+    "urlTemplate": "https://openlibrary.org/search?q={q}",
+    "active": true
+  },
+  {
+    "id": "archive",
+    "name": "Internet Archive",
+    "domain": "archive.org",
+    "category": "Public Domain",
+    "media": "both",
+    "license": "Open / CC",
+    "urlTemplate": "https://archive.org/search?query={q}",
+    "active": true
+  },
+  {
+    "id": "librivox",
+    "name": "LibriVox",
+    "domain": "librivox.org",
+    "category": "Audiobooks",
+    "media": "audiobook",
+    "license": "Public Domain",
+    "urlTemplate": "https://librivox.org/search?q={q}",
+    "active": true
+  },
+  {
+    "id": "openstax",
+    "name": "OpenStax",
+    "domain": "openstax.org",
+    "category": "Open Textbooks",
+    "media": "ebook",
+    "license": "CC BY",
+    "urlTemplate": "https://openstax.org/subjects?q={q}",
+    "active": true
+  },
+  {
+    "id": "doab",
+    "name": "DOAB",
+    "domain": "doabooks.org",
+    "category": "Academic & Journals",
+    "media": "ebook",
+    "license": "Open Access",
+    "urlTemplate": "https://www.doabooks.org/doab?func=search&query={q}",
+    "active": true
+  },
+  {
+    "id": "wikisource",
+    "name": "Wikisource",
+    "domain": "en.wikisource.org",
+    "category": "Public Domain",
+    "media": "ebook",
+    "license": "CC BY-SA",
+    "urlTemplate": "https://en.wikisource.org/w/index.php?search={q}",
+    "active": true
+  }
+]
